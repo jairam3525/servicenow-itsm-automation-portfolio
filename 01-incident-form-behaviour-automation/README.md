@@ -1,6 +1,6 @@
 # Incident Form Behavior Automation
 
-This project contains ServiceNow Client Script examples that improve Incident form behavior and guide users before submission.
+This project contains ServiceNow UI Policies and Client Script examples that improve Incident form behavior and guide users before submission.
 
 ## Focus Areas
 
